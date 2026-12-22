@@ -83,6 +83,12 @@ body {
     letter-spacing: 0.02em;
 }
 
+.brand-logo {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
 .brand-dot {
     width: 10px;
     height: 10px;
